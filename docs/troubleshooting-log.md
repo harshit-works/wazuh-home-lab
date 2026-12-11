@@ -48,3 +48,20 @@ Lessons: Adding tags to silence an error can hide the real cause. Before pasting
 Symptom: grep -c '"id":"100102"' alerts.json returned 0 and searching rule.id: 100102 showed nothing. Only the built-in rule 92052 appeared. The config test also warned: Rule ID '61603' is duplicated. Only the first occurrence will be considered.
 Cause: While testing a different parent rule, 61603 was typed into the rule's own ID (<rule id="61603">) instead of into <if_sid>. That ID already belongs to a built-in Wazuh rule, so Wazuh ignored the custom rule. A later sed command also failed to fix it because of a typo (level-"10" instead of level="10").
 Fix: Restored the ID with a line-specific command, sudo sed -i '37s/61603/100102/' /var/ossec/etc/rules/local_rules.xml, confirmed with grep -n "rule id=" local_rules.xml, then ran the test, restarted the manager, and generated a fresh event on Windows. Rule 100102 then appeared in the dashboard.
+buntu VM Stuck at Boot Splash Screen
+
+##Issue 6:
+
+Ubuntu VM occasionally got stuck on the startup splash screen and the desktop environment did not open.
+Investigation:
+Used Ctrl + Alt + F3 to access the terminal login.
+Accessed GRUB Advanced Options.
+Booted into recovery mode to investigate.
+Identified that an older installed kernel could successfully boot the desktop.
+Solution:
+Selected the older working kernel through GRUB Advanced Options and successfully booted into Ubuntu.
+Result:
+Ubuntu desktop became accessible again without reinstalling the virtual machine.
+Learning:
+
+Linux kernel updates can sometimes introduce boot or compatibility problems. Keeping an older working kernel provides a recovery option.
