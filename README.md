@@ -32,7 +32,9 @@ flowchart LR
 | 100100 | PowerShell process execution | T1059.001 | ✅ Working |
 | 100101 | Suspicious PowerShell arguments (-enc, hidden window) | T1059.001 | ✅ Working |
 | 100102 | Execution from a temp folder | T1204 | ✅ Working |
-| Planned | SSH brute force, Windows brute force, masquerading, persistence, new user, file integrity | T1110, T1036, T1547, T1136 | ⬜ |
+| 100103 | Execution from a temp folder | T1204 | ✅ Working |
+| 100104 | SSH brute force | T1110 | ✅ Working |
+| Planned | Windows brute force, masquerading, persistence, new user, file integrity | T1036, T1547, T1136 | ⬜ |
 
 ## 🧪 Test results
 
