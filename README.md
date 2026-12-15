@@ -9,7 +9,7 @@
 ![MITRE](https://img.shields.io/badge/MITRE%20ATT%26CK-Mapped-c8102e?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-Log%20Analysis-3776AB?style=for-the-badge)
 
-[Detections](#-detections) • [Architecture](#-architecture) • [Case Study](docs/case-study-1-ssh-brute-force.md) • [Troubleshooting](docs/troubleshooting-log.md) • [Roadmap](#-roadmap)
+[Detections](evidence) • [Architecture](#-architecture) • [Case Study](docs/case-study-1-ssh-brute-force.md) • [Troubleshooting](docs/troubleshooting-log.md) 
 
 </div>
 
