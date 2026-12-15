@@ -13,6 +13,12 @@
 - `alert.png` — Wazuh alert showing Rule 100101.
 - `event-detail.png` — Raw Sysmon event showing the suspicious command line.
 
+## Test performed & Detection result
+
+**What I did:** Executed PowerShell with suspicious arguments, including hidden window options.
+
+**What alerted:** Wazuh triggered Rule ID 100101 – Suspicious PowerShell arguments (MITRE T1059.001).
+
 ## Result
 
 Detection successfully tested in the Wazuh SOC home lab.
