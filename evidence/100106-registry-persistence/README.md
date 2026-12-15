@@ -33,6 +33,12 @@ The detection rule uses a regular expression to match Windows Registry paths, in
 
 This technique describes how attackers can configure programs to execute automatically when a user logs in.
 
+## Test performed & Detection result
+
+**What I did:** Modified a Windows Registry Run key to simulate a persistence technique.
+
+**What alerted:** Wazuh triggered Rule ID 100106 – Registry Run key modification (MITRE T1547.001).
+
 ## Screenshots
 
 | Screenshot | Description |
