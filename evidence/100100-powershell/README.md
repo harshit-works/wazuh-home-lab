@@ -13,6 +13,12 @@
 - `alert.png` — Wazuh alert showing the detection.
 - `event-detail.png` — Sysmon event details showing the PowerShell process.
 
+## Test performed & Detection result
+
+**What I did:** Executed PowerShell on the Windows test machine.
+
+**What alerted:** Wazuh triggered Rule ID 100100 – PowerShell execution (MITRE T1059.001).
+
 ## Result
 
 Detection successfully tested in the Wazuh SOC home lab.
