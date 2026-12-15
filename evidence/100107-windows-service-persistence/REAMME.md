@@ -34,6 +34,12 @@ The custom rule uses the built-in parent rule 61138 to identify new Windows serv
 
 Attackers can create or modify Windows services to execute programs in the background and maintain persistence.
 
+## Test performed & Detection result
+
+**What I did:** Created a test Windows service to simulate service-based persistence.
+
+**What alerted:** Wazuh triggered Rule ID 100107 – New Windows service installed (MITRE T1543.003).
+
 ## Screenshots
 
 | Screenshot | Description |
