@@ -86,6 +86,21 @@ A Python script that reads Linux authentication logs and identifies failed SSH l
 
 `Detection Engineering` `SIEM` `Log Analysis` `MITRE ATT&CK` `Sysmon` `Linux` `Windows` `Python` `Troubleshooting`
 
+## False-Positive Testing Summary
+
+| Rule ID | Benign activity tested | Result |
+|---|---|---|
+| 100100 | Normal PowerShell `Get-Date` execution | Alert generated as expected |
+| 100101 | Normal PowerShell commands | 0 alerts |
+| 100102 | Normal PowerShell activity | 0 alerts |
+| 100103 | Successful Windows login | 0 alerts |
+| 100104 | Successful SSH login | 0 alerts |
+| 100105 | Genuine `svchost.exe` activity | 0 alerts |
+| 100106 | Reading normal Registry Run entries | 0 alerts |
+| 100107 | Listing Windows services | 0 alerts |
+
+**Conclusion:** Benign activity tests did not trigger unexpected alerts for Rules 100101–100107. Rule 100100 correctly detected PowerShell execution, even when the command was harmless, because the rule detects PowerShell process creation regardless of intent.
+
 ## 🚀 Roadmap
 
 - [ ] Add case studies for registry persistence and masquerading
