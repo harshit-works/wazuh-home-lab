@@ -62,3 +62,17 @@ Result:
 Ubuntu desktop became accessible again without reinstalling the virtual machine.
 Learning:
 Linux kernel updates can sometimes introduce boot or compatibility problems. Keeping an older working kernel provides a recovery option.
+
+## Issues & Fixes
+
+1. **100100 alert did not show the command:** Sysmon Event ID 1 only logs process creation. Used Script Block Logging (Event ID 4104).
+2. **No 4104 events at first:** The registry key was missing. Enabled it and retested with a unique marker word (see also issue 5).
+3. **"There is not an event log" error:** Typed `-LogName=` and searched the Sysmon log. Used a space after `-LogName` with the PowerShell/Operational log.
+4. **Agent stopped after editing `ossec.conf` (ERROR 1226):** The file had two `</ossec_config>` closing tags. Deleted the first and checked the XML.
+5. **Search for `WAZUH-4104-TEST` found nothing:** Likely because the busy log pushed it out of the newest 30 events. Used `wevtutil`, newest first, with a unique marker.
+6. **No "Analyzing event log" line in `ossec.log`:** Likely this agent version does not log it. Confirmed collection end to end on the manager.
+7. **SSH "connection refused":** The SSH server was not set up, so nothing was listening on port 22. Edited the rules file directly in the Ubuntu VM.
+8. **Rules file error (nested groups):** New rules were pasted inside an existing group. Closed the old group first and removed the extra `</group>` at the bottom.
+9. **Stray line in rule 100109:** A `<group>` line copied from the rule above tagged it "persistence". Removed it.
+10. **Bad attribute closing for `type='pcre2'` (line 102):** A `>` was missing after `type="pcre2"`. Added it.
+11. **"tail -1: command not found":** Copy-paste split the command at the `|`. Ran it on one line or used `grep -c`.
