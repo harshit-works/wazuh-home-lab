@@ -23,4 +23,4 @@ This helps me understand false positives and improve detection accuracy.
 
 ## Further Testing
 
-Results for Rules 100101–100107 will be added here as testing is completed.
+Results for Rules 100101–100107 will be added here as testing is completed. 
