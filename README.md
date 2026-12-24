@@ -101,13 +101,6 @@ A Python script that reads Linux authentication logs and identifies failed SSH l
 
 **Conclusion:** Benign activity tests did not trigger unexpected alerts for Rules 100101–100107. Rule 100100 correctly detected PowerShell execution, even when the command was harmless, because the rule detects PowerShell process creation regardless of intent.
 
-## 🚀 Roadmap
-
-- [ ] Add case studies for registry persistence and masquerading
-- [ ] Tune rules to reduce false positives
-- [ ] Block SSH brute force with Wazuh Active Response
-- [ ] Test detections with Atomic Red Team
-- [ ] Add network detection with Suricata
 
 ---
 
